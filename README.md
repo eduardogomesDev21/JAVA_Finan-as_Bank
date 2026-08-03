@@ -232,11 +232,6 @@ Saldo = Σ receitas − Σ despesas (por usuário).
 
 ---
 
-## 📄 Licença
-
-Distribuído sob a licença MIT. Veja `LICENSE` para mais informações.
-
----
 
 > Projeto de estudo/portfólio — construído para demonstrar boas práticas de desenvolvimento
 > full stack com Java/Spring Boot e React.
