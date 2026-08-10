@@ -195,13 +195,18 @@ Saldo = Σ receitas − Σ despesas (por usuário).
 
 ## 📸 Screenshots
 
-| Login | Dashboard |
-|---|---|
-| _Adicionar screenshot_ | _Adicionar screenshot_ |
+Login 
+<img width="1358" height="628" alt="login java" src="https://github.com/user-attachments/assets/4afff7bf-bad6-4c53-bfb2-264652d59c61" />
 
-| Receitas/Despesas | Perfil |
-|---|---|
-| _Adicionar screenshot_ | _Adicionar screenshot_ |
+Dashboard
+<img width="1360" height="637" alt="dash 2 java" src="https://github.com/user-attachments/assets/4acc0cb2-25b7-48bf-b265-35a7811e3dd1" />
+
+Receitas/Despesas
+<img width="1360" height="632" alt="receitas java" src="https://github.com/user-attachments/assets/ce769561-b3cf-47eb-b4a9-a2dd62fea866" />
+<img width="1364" height="637" alt="despesas java" src="https://github.com/user-attachments/assets/30238312-3195-46df-8809-4b4ed1dc91e7" />
+
+Perfil 
+ <img width="1363" height="631" alt="perfil java" src="https://github.com/user-attachments/assets/ab872d35-d24a-452c-a78f-ce6ad45ecc79" />
 
 ---
 
